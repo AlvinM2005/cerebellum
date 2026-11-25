@@ -624,13 +624,13 @@ Example: For participant ctrl01, the generated results file will be: ctrl01_nBac
 
 - **Overwrite Protection (Versioning):**
 
- If the same participant ID is used more than once on the same date, the output CSV is not overwritten. Instead, a version suffix (_v2, _v3, etc.) is appended after the ID for subsequent runs.
+ If the same participant ID is used more than once on the same date, the output CSV is not overwritten. Instead, a version suffix (_v02, _v03, etc.) is appended after the date for subsequent runs (same convention in all tasks). The participant_id column keeps the original ID.
 
 -First run: ctrl01_nBack_results_2026_02_03.csv
 
---Second run: ctrl01_v2_nBack_results_2026_02_03.csv
+--Second run: ctrl01_nBack_results_2026_02_03_v02.csv
 
-Third run: ctrl01_v3_nBack_results_2026_02_03.csv
+Third run: ctrl01_nBack_results_2026_02_03_v03.csv
 
 - **Task Column:**
 

@@ -42,7 +42,7 @@ from utils.event_handler import ControlState, EventHandler
 from utils.logger import get_logger
 from utils.paths import KNOCK_SOUND, UNDERSTANDING_CHECK_IMAGE, COUNTDOWN_IMAGE
 from utils.saves import update_save_clamp, save_trajectory
-from ui.pygame_render import toggle_full_screen, place_image
+from ui.pygame_render import toggle_full_screen, place_image, refresh_display
 
 
 logger = get_logger("./src/core/clamp")
@@ -66,7 +66,7 @@ AFTER_NO_FB_BASELINE_MESSAGE = [
 UNDERSTANDING_CORRECT_KEY = "a"
 
 MOVE_FASTER_TEXT = "Please move faster and further"
-SEARCH_HINT_TEXT = "To find your cursor, try moving your mouse to the center of the screen."
+SEARCH_HINT_TEXT = "Move the white dot back to the center circle to start the next reach."
 
 
 # ---------- Trials ----------
@@ -283,14 +283,16 @@ class ClampTask:
         self.capturing = False
         self.geo_version = 0    # incremented whenever the display (and geometry) is rebuilt
         self._rebuild()
+        logger.info(f"Display at task start: {self.screen.get_size()} | driver = {pygame.display.get_driver()} | "
+                    f"active = {pygame.display.get_active()} | mixer = {pygame.mixer.get_init()}")
 
     # ----- sound -----
 
     def _make_knock(self) -> pygame.mixer.Sound | None:
         """Load the 'knock' sound (resources/sounds/knock_short_quiet.wav); None if audio is unavailable."""
         try:
-            pygame.mixer.quit()
-            pygame.mixer.init(frequency=cfg.KNOCK_SAMPLE_RATE, size=-16, channels=2, buffer=512)
+            if not pygame.mixer.get_init():     # normally opened at start-up (experiment_flow.run)
+                pygame.mixer.init(frequency=cfg.KNOCK_SAMPLE_RATE, size=-16, channels=2, buffer=512)
             return pygame.mixer.Sound(str(KNOCK_SOUND))
         except Exception as e:      # no audio device, missing file etc.: run silently
             logger.warning(f"Knock sound unavailable: {e}")
@@ -342,6 +344,18 @@ class ClampTask:
             pygame.event.set_grab(on)
         except pygame.error:
             pass    # display already closed (quit path)
+
+    def _refresh_display(self) -> None:
+        """
+        Recreate the window before trials start (task start, after instruction pages and after the pause): on macOS the
+        window intermittently shows black instead of what is drawn, and recreating it fixes this.
+        Call with the mouse already captured; the capture is re-applied to the new window.
+        """
+        self.screen = refresh_display()
+        if self.capturing:
+            self._capture_mouse(True)
+        self._rebuild()
+        self._flush()
 
     def _toggle_fs(self) -> None:
         """Toggle fullscreen and rebuild everything that depends on the display."""
@@ -455,8 +469,8 @@ class ClampTask:
         self._capture_mouse(False)
         self._hand = None
         self.screen = self.show_pages(self.screen, pages)
-        self._rebuild()
         self._capture_mouse(True)
+        self._refresh_display()
 
     def show_pause(self, seconds: int) -> None:
         """Mandatory pause with a countdown; continues automatically when it reaches zero."""
@@ -472,11 +486,14 @@ class ClampTask:
                 return
             shown = (math.ceil(remaining), self.geo_version)
             if shown != drawn:      # redraw only when the number changes or the display was rebuilt
-                place_image(self.screen, COUNTDOWN_IMAGE)       # break page (resources/instructions)
-                font = pygame.font.Font(None, round(cfg.COUNTDOWN_FONT_FRAC * self.geo.h))
+                page = place_image(self.screen, COUNTDOWN_IMAGE)       # break page (resources/instructions)
+                if page is None:        # image unavailable: place the number relative to the screen
+                    self.screen.fill(cfg.BLACK_RGB)
+                    page = self.screen.get_rect()
+                font = pygame.font.Font(None, round(cfg.COUNTDOWN_FONT_FRAC * page.h))
                 surf = font.render(str(shown[0]), True, cfg.COCO_RGB)
-                self.screen.blit(surf, surf.get_rect(center=(round(cfg.COUNTDOWN_CENTER_FRAC[0] * self.geo.w),
-                                                          round(cfg.COUNTDOWN_CENTER_FRAC[1] * self.geo.h))))
+                self.screen.blit(surf, surf.get_rect(center=(page.x + round(cfg.COUNTDOWN_CENTER_FRAC[0] * page.w),
+                                                          page.y + round(cfg.COUNTDOWN_CENTER_FRAC[1] * page.h))))
                 pygame.display.flip()
                 drawn = shown
             self.clock.tick(cfg.CLAMP_MAX_FPS)
@@ -767,7 +784,10 @@ class ClampTask:
             self.show_pause(trial.pause_s)
         if trial.break_message:
             self.show_message(trial.break_message)
-        self.show_instruction_pages(trial.after_pages)
+        if trial.after_pages:
+            self.show_instruction_pages(trial.after_pages)      # recreates the window itself
+        elif trial.pause_s or trial.break_message:
+            self._refresh_display()     # pause / message straight into trials: recreate the window (macOS black screen)
 
     # ----- whole task -----
 
@@ -780,6 +800,7 @@ class ClampTask:
         """
         n_demo = len(cfg.CLAMP_DEMO_REACHES)
         self._capture_mouse(True)
+        self._refresh_display()
         try:
             for trial in self.trials:
                 self._run_trial_and_post(trial, 0)

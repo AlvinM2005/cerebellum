@@ -38,17 +38,17 @@ def _apply_display_mode() -> pygame.Surface:
     """
     Create the window for the current cfg._is_fullscreen state.
     Fullscreen uses the native desktop size; windowed uses the fixed WINDOW_W x WINDOW_H.
+
+    Fullscreen is requested with size (0, 0), which pygame turns into "desktop" fullscreen (as in ET).
+    An explicit size gives exclusive fullscreen, which on macOS can intermittently leave the window
+    behind the system's black shield window: the program keeps drawing but the screen stays black.
     """
     if cfg._is_fullscreen:
-        try:
-            cfg.SCREEN_W, cfg.SCREEN_H = pygame.display.get_desktop_sizes()[0]
-        except Exception:
-            info = pygame.display.Info()
-            cfg.SCREEN_W, cfg.SCREEN_H = info.current_w, info.current_h
-        screen = pygame.display.set_mode((cfg.SCREEN_W, cfg.SCREEN_H), pygame.FULLSCREEN, vsync=1)
+        screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
+        cfg.SCREEN_W, cfg.SCREEN_H = screen.get_size()
     else:
         cfg.SCREEN_W, cfg.SCREEN_H = cfg.WINDOW_W, cfg.WINDOW_H
-        screen = pygame.display.set_mode((cfg.SCREEN_W, cfg.SCREEN_H), 0, vsync=1)
+        screen = pygame.display.set_mode((cfg.SCREEN_W, cfg.SCREEN_H), 0)
     if not cfg.TEXT_INPUT_ON:
         pygame.key.stop_text_input()    # keep the IME from swallowing letter keys (L / R / ...)
     return screen
@@ -65,6 +65,21 @@ def init_display() -> pygame.Surface:
     screen = _apply_display_mode()
     pygame.display.set_caption("TASK")
     logger.info(f"[init_display] {'fullscreen' if cfg._is_fullscreen else 'windowed'}: {cfg.SCREEN_W} x {cfg.SCREEN_H}")
+    return screen
+
+
+def refresh_display() -> pygame.Surface:
+    """
+    Recreate the window in its current mode.
+
+    On macOS the window intermittently stops showing what is drawn when the clamp task starts
+    (pygame keeps drawing, the screen stays black); recreating the window restores the image.
+
+    :return: New pygame display surface
+    :rtype: pygame.Surface
+    """
+    screen = _apply_display_mode()
+    logger.info(f"[refresh_display] {'fullscreen' if cfg._is_fullscreen else 'windowed'}: {cfg.SCREEN_W} x {cfg.SCREEN_H}")
     return screen
 
 
@@ -252,82 +267,6 @@ def get_participant_id(screen: pygame.Surface) -> pygame.Surface:
 
             if event.unicode:
                 input_text += "".join(ch for ch in event.unicode if ch.isprintable())
-
-        pygame.time.delay(10)
-
-
-MOUSE_TYPE_OPTIONS = {
-    pygame.K_1: "Optical mouse",
-    pygame.K_KP1: "Optical mouse",
-    pygame.K_2: "Trackpad mouse",
-    pygame.K_KP2: "Trackpad mouse",
-    pygame.K_3: "Trackball mouse",
-    pygame.K_KP3: "Trackball mouse",
-}
-
-
-def get_mouse_type(screen: pygame.Surface) -> pygame.Surface:
-    """
-    Show the mouse-type page (text-rendered) and store the choice in cfg.MOUSE_TYPE.
-
-    Keys: 1 = Optical mouse (standard mouse), 2 = Trackpad mouse, 3 = Trackball mouse;
-    ENTER confirms the current selection. ESC toggles fullscreen, as on the other admin pages.
-
-    :param screen: Current display surface
-    :type screen: pygame.Surface
-
-    :return: Possibly updated display surface
-    :rtype: pygame.Surface
-    """
-    font = pygame.font.Font(None, cfg.FONT_SMALL)
-    selected: str | None = None
-
-    while True:
-        screen.fill(cfg.BLACK_RGB)
-        cy = screen.get_rect().centery
-        step = cfg.FONT_SMALL + 16
-
-        lines = [
-            ("What type of mouse are you using?", cfg.WHITE_RGB, -2.5),
-            ("1 - Optical mouse (standard mouse)", cfg.COCO_RGB, -1.0),
-            ("2 - Trackpad mouse", cfg.COCO_RGB, 0.0),
-            ("3 - Trackball mouse", cfg.COCO_RGB, 1.0),
-            (
-                f"Selected: {selected}" if selected else "Press 1, 2 or 3 to select",
-                cfg.YELLOW_RGB if selected else cfg.GRAY_RGB,
-                2.5,
-            ),
-            ("Press ENTER to confirm", cfg.GRAY_RGB, 3.5),
-        ]
-        for text, color, offset in lines:
-            _render_centered_text(screen, font, text, int(cy + offset * step), color)
-        pygame.display.flip()
-
-        for event in pygame.event.get():
-            if event.type == pygame.QUIT:
-                pygame.quit()
-                raise SystemExit
-
-            if event.type != pygame.KEYDOWN:
-                continue
-
-            if event.key == pygame.K_ESCAPE:
-                pygame.event.clear()
-                screen = toggle_full_screen(screen)
-                pygame.event.clear()
-                continue
-
-            if event.key in MOUSE_TYPE_OPTIONS:
-                selected = MOUSE_TYPE_OPTIONS[event.key]
-                continue
-
-            if event.key in (pygame.K_RETURN, pygame.K_KP_ENTER):
-                if selected is None:
-                    logger.warning("[admin] Mouse type not selected; press 1-3 before ENTER")
-                    continue
-                cfg.MOUSE_TYPE = selected
-                pygame.event.clear()
-                return screen
 
         pygame.time.delay(10)
 
@@ -522,7 +461,7 @@ def place_image(
     center: Optional[Tuple[float, float]] = None,
     resize: Optional[Tuple[int, int]] = None,
     overlay: bool = False,
-) -> None:
+) -> Optional[pygame.Rect]:
     """
     Load an image from disk, resize it, and blit it onto the screen at a given center position.
 
@@ -537,7 +476,8 @@ def place_image(
         - If None, defaults to the screen center.
         - Must be a 2-tuple (x, y) within screen bounds.
     - resize:
-        - If None, defaults to the screen size.
+        - If None, the image keeps its aspect ratio and is scaled to fit within
+          cfg.PAGE_MAX_FRAC of the screen width and height.
         - Must be a 2-tuple (width, height) with positive values.
 
     Visual settings (overlay:
@@ -559,7 +499,8 @@ def place_image(
     :param overlay: Activate overlay mode (default = False)
     :type overlay: bool
 
-    :return: None
+    :return: Screen area covered by the image, or None if it could not be drawn
+    :rtype: pygame.Rect | None
     """
 
     # Get screen geometry
@@ -568,6 +509,7 @@ def place_image(
     # Default parameters
     if center is None:
         center = (screen_w / 2, screen_h / 2)
+    fit_page = resize is None      # no explicit size: fit the image, keeping its aspect ratio
     if resize is None:
         resize = (screen_w, screen_h)
 
@@ -610,6 +552,11 @@ def place_image(
         logger.error(f"[place_image] Failed to load image -> {img_path} | {e}")
         return
 
+    if fit_page:
+        img_w, img_h = img.get_size()
+        scale = cfg.PAGE_MAX_FRAC * min(screen_w / img_w, screen_h / img_h)
+        target_w, target_h = int(img_w * scale), int(img_h * scale)
+
     # Resize image
     img = pygame.transform.smoothscale(img, (target_w, target_h))
 
@@ -620,6 +567,7 @@ def place_image(
     # Blit image at target center
     img_rect = img.get_rect(center=(target_cx, target_cy))
     screen.blit(img, img_rect)
+    return img_rect
 
 
 def show_feedback(screen: pygame.Surface, status: str) -> None:

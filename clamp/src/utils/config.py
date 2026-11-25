@@ -5,7 +5,7 @@ Centralized configuration constants for experiment parameters and runtime state.
 
 
 # ---------- Default ----------
-# MODE = "demo"       # quick testing
+#MODE = "demo"       # quick testing
 MODE = "full"     # real participant runs
 
 
@@ -39,9 +39,12 @@ FONT_LARGE = 72 # titles (px)
 # Only the pages listed here are loaded.
 INSTRUCTION_PAGES = (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15)
 
-# Pause countdown number (drawn over resources/instructions/count_down.png, which is scaled to the full screen)
-COUNTDOWN_FONT_FRAC = 0.20          # height of the number as a fraction of the screen height
-COUNTDOWN_CENTER_FRAC = (0.5, 0.79) # center of the number as (fraction of width, fraction of height); (0.5, 0.5) = screen center
+# Instruction and admin images keep their aspect ratio and fit within this fraction of the screen
+PAGE_MAX_FRAC = 0.9
+
+# Pause countdown number (drawn over resources/instructions/count_down.png)
+COUNTDOWN_FONT_FRAC = 0.20          # height of the number as a fraction of the image height
+COUNTDOWN_CENTER_FRAC = (0.5, 0.79) # center of the number as (fraction of image width, fraction of image height); (0.5, 0.5) = image center
 
 if MODE == "demo":
     MIN_READING_TIME = 100  # minimum time per instruction page before allowing next (ms)
@@ -153,7 +156,6 @@ DH: str | None = None                   # participant's dominant hand (left / ri
 UH: str | None = None                   # hand used during task (left / right)
 GROUP: int | None = None                # group index (1..6)
 SESSION: int | None = None              # session index (1..6)
-MOUSE_TYPE: str | None = None           # mouse type (Optical mouse / Trackpad mouse / Trackball mouse)
 START_TIME: str | None = None           # task start time (ISO format)
 
 _is_fullscreen: bool = True         # current fullscreen state

@@ -26,7 +26,6 @@ from ui.pygame_render import (
     init_display,
     toggle_full_screen,
     get_participant_id,
-    get_mouse_type,
     run_admin_flow,
     place_image,
 )
@@ -218,14 +217,13 @@ def run() -> None:
 
     Steps:
     1) get_participant_id (MAPPING computed from the PID suffix)
-    2) get_mouse_type
-    3) admin flow: Group / Session / Dominant Hand / Hand Used
-    4) instructions 1-6 (SPACE to advance)
-    5) clamp task: cycle-based trials with the instruction pages inserted between the phases
+    2) admin flow: Group / Session / Dominant Hand / Hand Used
+    3) instructions 1-6 (SPACE to advance)
+    4) clamp task: cycle-based trials with the instruction pages inserted between the phases
        (feedback baseline -> 7, 9, 10 -> practice -> understanding check [wrong: 8, 9, 10 and
        practice again] -> 12, 13 -> clamp -> countdown pause (aftereffect instructions) -> aftereffect)
-    6) instruction 15 (end page)
-    7) end task
+    5) instruction 15 (end page)
+    6) end task
 
     Page numbers are the image numbers in resources/instructions (only the pages in
     cfg.INSTRUCTION_PAGES are loaded). The no-feedback baseline is disabled
@@ -233,6 +231,8 @@ def run() -> None:
 
     :return: None
     """
+    # Open the audio mixer once, before the display, at the knock sound's rate (the clamp task only loads the sound)
+    pygame.mixer.pre_init(frequency=cfg.KNOCK_SAMPLE_RATE, size=-16, channels=2, buffer=512)
     pygame.init()
     pygame.font.init()
     cfg.START_TIME = datetime.datetime.now().isoformat()
@@ -246,13 +246,10 @@ def run() -> None:
         cfg.TEXT_INPUT_ON = False
         pygame.key.stop_text_input()   # raw key events only from here on (IME would swallow L / R / letters)
 
-        # 2) Mouse type (Optical / Trackpad / Trackball)
-        screen = get_mouse_type(screen)
-
-        # 3) Admin flow: Group / Session / Dominant Hand / Hand Used
+        # 2) Admin flow: Group / Session / Dominant Hand / Hand Used
         screen = run_admin_flow(screen)
         logger.info(
-            f"Participant ID = {cfg.PID} | Group = {cfg.GROUP} | Session = {cfg.SESSION} | Dominant Hand = {cfg.DH} | Hand Used = {cfg.UH} | Mouse = {cfg.MOUSE_TYPE}"
+            f"Participant ID = {cfg.PID} | Group = {cfg.GROUP} | Session = {cfg.SESSION} | Dominant Hand = {cfg.DH} | Hand Used = {cfg.UH}"
         )
 
         # Load assets
@@ -269,13 +266,13 @@ def run() -> None:
                 screen = _show_instruction_page(screen, INSTRUCTIONS[n], event_handler)
             return screen
 
-        # 4) instructions 1-6
+        # 3) instructions 1-6
         screen = show_pages(screen, (1, 2, 3, 4, 5, 6))
 
-        # 5) clamp task (replaces the practice and test blocks); shows the other pages between its phases
+        # 4) clamp task (replaces the practice and test blocks); shows the other pages between its phases
         screen = run_clamp_task(screen, event_handler, show_pages=show_pages)
 
-        # 6) instruction 15 (end page)
+        # 5) instruction 15 (end page)
         screen = _show_end_page(screen, INSTRUCTIONS[15], event_handler)
 
         logger.info("Task completed successfully!")

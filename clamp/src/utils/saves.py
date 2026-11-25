@@ -49,7 +49,6 @@ COLUMNS = [
     "hand_used",            # hand used during task (left / right)
     "mode",                 # task mode (demo / full)
     "mapping",              # task mapping (1 / 2)
-    "mouse_type",           # Optical mouse / Trackpad mouse / Trackball mouse
     "window_width_px",      # clamp task: width of the display surface during the trial (px)
     "window_height_px",     # clamp task: height H of the display surface during the trial (px)
     "target_dist_px",       # clamp task: target distance D in pixels (0.371 x H)
@@ -125,7 +124,7 @@ def _results_csv_path() -> tuple[Path, str]:
 
 
 def _trajectories_path_for(results_path: Path) -> Path:
-    """Trajectory file path matching a results file ({PID}_clamp_trajectories_[NN_]YYYY_MM_DD.csv)."""
+    """Trajectory file path matching a results file ({PID}_clamp_trajectories_YYYY_MM_DD[_vNN].csv)."""
     return results_path.with_name(
         results_path.name.replace(f"_{TASK_NAME}_results_", f"_{TASK_NAME}_trajectories_", 1)
     )
@@ -137,8 +136,8 @@ def create_save() -> None:
 
     Filename format:
     - {PID}_{TASK_NAME}_results_YYYY_MM_DD.csv
-    - If the file exists, increment with a two-digit counter:
-      {PID}_{TASK_NAME}_results_02_YYYY_MM_DD.csv, 03, ...
+    - If the file exists, add a version suffix after the date (same naming as ET):
+      {PID}_{TASK_NAME}_results_YYYY_MM_DD_v02.csv, v03, ..., v10, ...
 
     :return: None
     """
@@ -154,7 +153,7 @@ def create_save() -> None:
         base_pid = cfg.PID or "unknown"
         counter = 2
         while True:
-            stem = f"{base_pid}_{TASK_NAME}_results_{counter:02d}_{date_str}.csv"
+            stem = f"{base_pid}_{TASK_NAME}_results_{date_str}_v{counter:02d}.csv"
             candidate = RESULTS_DIR / stem
             if not candidate.exists():
                 csv_path = candidate
@@ -431,7 +430,6 @@ def update_save_clamp(
         "reaction_time": round(reaction_time, 1),
         "start_time": cfg._start_time,
         "end_time": cfg._end_time,
-        "mouse_type": cfg.MOUSE_TYPE,
         "replay_index": replay_index,
         "target_angle": target_angle,
         "clamp_offset": clamp_offset,
