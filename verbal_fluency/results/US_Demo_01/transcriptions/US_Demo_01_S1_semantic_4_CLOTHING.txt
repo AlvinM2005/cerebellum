@@ -1,0 +1,32 @@
+file: US_Demo_01_S1_semantic_4_CLOTHING.wav
+participant_id: US_Demo_01
+session: S1
+block: semantic
+position_in_block: 4
+category: CLOTHING
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: shirt, t-shirt, blouse, sweater, hoodie, jacket, coat, vest, pants, jeans, shorts, skirt, dress, suit, tie, socks, shoes, boots, sneakers, sandals, slippers, hat, cap, beanie, scarf, gloves, mittens, belt, underwear, bra, pajamas, robe, leggings, tank top, overalls, cardigan, blazer, tuxedo, swimsuit, bikini,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:35:53
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+shirt, t-shirt, slip pants, shoes, socks, sweater,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.846	1.147	00:00.846	00:01.147	0.800	shirt
+2	1.529	2.050	00:01.529	00:02.050	0.790	t-shirt
+3	2.151	2.432	00:02.151	00:02.432	0.825	slip
+4	2.452	2.793	00:02.452	00:02.793	0.902	pants
+5	2.933	3.274	00:02.933	00:03.274	0.850	shoes
+6	3.756	4.177	00:03.756	00:04.177	0.903	socks
+7	4.559	4.920	00:04.559	00:04.920	0.946	sweater
+
+## Segments
+start_s	end_s	text
+0.846	4.920	shirt, t-shirt, slip pants, shoes, socks, sweater,

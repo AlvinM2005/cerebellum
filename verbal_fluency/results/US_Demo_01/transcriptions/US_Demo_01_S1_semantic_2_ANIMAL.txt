@@ -1,0 +1,33 @@
+file: US_Demo_01_S1_semantic_2_ANIMAL.wav
+participant_id: US_Demo_01
+session: S1
+block: semantic
+position_in_block: 2
+category: ANIMAL
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: cat, dog, horse, cow, pig, sheep, goat, chicken, duck, lion, tiger, bear, wolf, fox, deer, rabbit, mouse, rat, squirrel, monkey, gorilla, chimpanzee, elephant, giraffe, zebra, hippopotamus, rhinoceros, kangaroo, koala, panda, camel, llama, flamingo, penguin, eagle, owl, parrot, pelican, ostrich, snake,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:35:32
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+hyena, chinchilla, hamster, dog, cat, mouse, rabbit, bear,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.726	1.248	00:00.726	00:01.248	0.809	hyena
+2	1.288	1.930	00:01.288	00:01.930	0.889	chinchilla
+3	1.970	2.512	00:01.970	00:02.512	0.911	hamster
+4	2.532	2.933	00:02.532	00:02.933	0.840	dog
+5	2.993	3.395	00:02.993	00:03.395	0.959	cat
+6	3.515	3.937	00:03.515	00:03.937	0.965	mouse
+7	4.057	4.478	00:04.057	00:04.478	0.997	rabbit
+8	4.719	5.000	00:04.719	00:05.000	0.646	bear
+
+## Segments
+start_s	end_s	text
+0.726	5.000	hyena, chinchilla, hamster, dog, cat, mouse, rabbit, bear,

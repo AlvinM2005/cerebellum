@@ -1,0 +1,28 @@
+file: US_Demo_01_S1_phonemic_4_M.wav
+participant_id: US_Demo_01
+session: S1
+block: phonemic
+position_in_block: 4
+letter: M
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: machine, mad, magazine, magic, magnet, mail, make, man, mango, map, marble, march, market, mask, match, math, meal, meat, medal, medicine, melon, memory, metal, microwave, milk, mind, mirror, money, monkey, monster, month, moon, morning, mother, motor, mountain, mouse, mouth, movie, mud,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:36:28
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+Michigan, Missouri, master,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	1.179	1.883	00:01.179	00:01.883	0.940	Michigan
+2	1.943	2.647	00:01.943	00:02.647	0.788	Missouri
+3	3.351	3.894	00:03.351	00:03.894	0.912	master
+
+## Segments
+start_s	end_s	text
+1.179	3.894	Michigan, Missouri, master,

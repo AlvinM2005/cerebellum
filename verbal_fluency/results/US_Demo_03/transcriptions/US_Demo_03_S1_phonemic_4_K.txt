@@ -1,0 +1,27 @@
+file: US_Demo_03_S1_phonemic_4_K.wav
+participant_id: US_Demo_03
+session: S1
+block: phonemic
+position_in_block: 4
+letter: K
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: kangaroo, karate, kayak, keep, kettle, key, keyboard, kick, kid, kidney, kill, kind, king, kingdom, kiss, kit, kitchen, kite, kitten, kiwi, knee, kneel, knife, knight, knit, knock, knot, know, knowledge, koala, kernel, ketchup, kennel, kelp, keg, kilogram, kindle,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:56:06
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+kite, karate.
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.834	1.219	00:00.834	00:01.219	0.790	kite
+2	1.745	2.352	00:01.745	00:02.352	0.801	karate
+
+## Segments
+start_s	end_s	text
+0.834	2.352	kite, karate.

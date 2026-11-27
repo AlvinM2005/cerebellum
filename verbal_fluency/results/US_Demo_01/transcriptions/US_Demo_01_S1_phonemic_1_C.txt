@@ -1,0 +1,29 @@
+file: US_Demo_01_S1_phonemic_1_C.wav
+participant_id: US_Demo_01
+session: S1
+block: phonemic
+position_in_block: 1
+letter: C
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: cat, car, cake, candle, camera, candy, cap, card, carpet, carrot, castle, cave, cereal, chair, chalk, cheese, cherry, chicken, child, church, circle, city, class, clock, cloud, coat, coffee, coin, cold, color, computer, cookie, corn, cotton, couch, cow, crab, cup, curtain, cycle,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:36:02
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+carrot, chinchilla, celery, cabinet,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.834	1.295	00:00.834	00:01.295	0.803	carrot
+2	1.375	2.236	00:01.375	00:02.236	0.911	chinchilla
+3	2.436	3.097	00:02.436	00:03.097	0.855	celery
+4	4.039	4.820	00:04.039	00:04.820	0.946	cabinet
+
+## Segments
+start_s	end_s	text
+0.834	4.820	carrot, chinchilla, celery, cabinet,

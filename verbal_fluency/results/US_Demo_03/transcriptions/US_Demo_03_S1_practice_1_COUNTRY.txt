@@ -1,0 +1,29 @@
+file: US_Demo_03_S1_practice_1_COUNTRY.wav
+participant_id: US_Demo_03
+session: S1
+block: practice
+position_in_block: 1
+category: COUNTRY
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: United States, Canada, Mexico, Brazil, Argentina, Chile, Peru, Colombia, Venezuela, Cuba, England, France, Germany, Italy, Spain, Portugal, Ireland, Netherlands, Belgium, Switzerland, Austria, Sweden, Norway, Denmark, Finland, Poland, Greece, Russia, Ukraine, Turkey, Egypt, Nigeria, Kenya, South Africa, Morocco, Ethiopia, China, Japan, Korea, India,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:54:54
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+America, Canada, Mexico, Spain,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.798	1.442	00:00.798	00:01.442	0.760	America
+2	2.125	2.728	00:02.125	00:02.728	0.871	Canada
+3	3.633	4.276	00:03.633	00:04.276	0.927	Mexico
+4	4.457	4.859	00:04.457	00:04.859	0.852	Spain
+
+## Segments
+start_s	end_s	text
+0.798	4.859	America, Canada, Mexico, Spain,

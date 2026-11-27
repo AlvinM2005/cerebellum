@@ -1,0 +1,28 @@
+file: US_Demo_03_S1_phonemic_2_M.wav
+participant_id: US_Demo_03
+session: S1
+block: phonemic
+position_in_block: 2
+letter: M
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: machine, mad, magazine, magic, magnet, mail, make, man, mango, map, marble, march, market, mask, match, math, meal, meat, medal, medicine, melon, memory, metal, microwave, milk, mind, mirror, money, monkey, monster, month, moon, morning, mother, motor, mountain, mouse, mouth, movie, mud,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:55:49
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+march, mace, mercy,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	1.039	1.481	00:01.039	00:01.481	0.973	march
+2	2.004	2.406	00:02.004	00:02.406	0.944	mace
+3	3.694	4.257	00:03.694	00:04.257	0.947	mercy
+
+## Segments
+start_s	end_s	text
+1.039	4.257	march, mace, mercy,

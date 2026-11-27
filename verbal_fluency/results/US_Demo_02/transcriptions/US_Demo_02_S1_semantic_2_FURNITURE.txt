@@ -1,0 +1,30 @@
+file: US_Demo_02_S1_semantic_2_FURNITURE.wav
+participant_id: US_Demo_02
+session: S1
+block: semantic
+position_in_block: 2
+category: FURNITURE
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: chair, table, desk, sofa, couch, bed, dresser, nightstand, bookshelf, bookcase, cabinet, cupboard, wardrobe, armoire, stool, bench, ottoman, recliner, futon, crib, bunk bed, hutch, credenza, sideboard, buffet, vanity, chest, loveseat, armchair, rocking chair, coffee table, end table, dining table, filing cabinet, lamp, mirror, headboard, shelf, chaise, hammock,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:37:35
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+chair, desk, bed, table, counter,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.879	1.241	00:00.879	00:01.241	0.866	chair
+2	1.301	1.663	00:01.301	00:01.663	0.935	desk
+3	1.703	2.065	00:01.703	00:02.065	0.905	bed
+4	2.206	2.688	00:02.206	00:02.688	0.927	table
+5	3.070	3.472	00:03.070	00:03.472	0.918	counter
+
+## Segments
+start_s	end_s	text
+0.879	3.472	chair, desk, bed, table, counter,

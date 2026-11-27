@@ -1,0 +1,31 @@
+file: US_Demo_03_S1_semantic_4_FRUIT.wav
+participant_id: US_Demo_03
+session: S1
+block: semantic
+position_in_block: 4
+category: FRUIT
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: apple, banana, orange, grape, strawberry, blueberry, raspberry, blackberry, cranberry, cherry, peach, pear, plum, apricot, mango, pineapple, papaya, watermelon, cantaloupe, honeydew, kiwi, lemon, lime, grapefruit, tangerine, clementine, coconut, pomegranate, fig, date, guava, passion fruit, dragon fruit, lychee, persimmon, nectarine, avocado, tomato, starfruit, durian,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:55:33
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+mango, cucumber, watermelon, apple, banana, pear,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.794	1.276	00:00.794	00:01.276	0.797	mango
+2	1.356	1.958	00:01.356	00:01.958	0.888	cucumber
+3	2.038	2.680	00:02.038	00:02.680	0.895	watermelon
+4	2.820	3.161	00:02.820	00:03.161	0.936	apple
+5	3.262	3.763	00:03.262	00:03.763	0.933	banana
+6	3.924	4.184	00:03.924	00:04.184	0.851	pear
+
+## Segments
+start_s	end_s	text
+0.794	4.184	mango, cucumber, watermelon, apple, banana, pear,

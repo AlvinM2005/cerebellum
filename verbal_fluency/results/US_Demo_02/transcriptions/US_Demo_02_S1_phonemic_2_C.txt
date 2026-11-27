@@ -1,0 +1,29 @@
+file: US_Demo_02_S1_phonemic_2_C.wav
+participant_id: US_Demo_02
+session: S1
+block: phonemic
+position_in_block: 2
+letter: C
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: cat, car, cake, candle, camera, candy, cap, card, carpet, carrot, castle, cave, cereal, chair, chalk, cheese, cherry, chicken, child, church, circle, city, class, clock, cloud, coat, coffee, coin, cold, color, computer, cookie, corn, cotton, couch, cow, crab, cup, curtain, cycle,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:38:11
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+cat, cannon, camera, koala,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	1.154	1.535	00:01.154	00:01.535	0.921	cat
+2	1.735	2.837	00:01.735	00:02.837	0.919	cannon
+3	3.237	3.898	00:03.237	00:03.898	0.961	camera
+4	4.419	4.840	00:04.419	00:04.840	0.693	koala
+
+## Segments
+start_s	end_s	text
+1.154	4.840	cat, cannon, camera, koala,

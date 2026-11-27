@@ -1,0 +1,30 @@
+file: US_Demo_02_S1_practice_1_COUNTRY.wav
+participant_id: US_Demo_02
+session: S1
+block: practice
+position_in_block: 1
+category: COUNTRY
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: United States, Canada, Mexico, Brazil, Argentina, Chile, Peru, Colombia, Venezuela, Cuba, England, France, Germany, Italy, Spain, Portugal, Ireland, Netherlands, Belgium, Switzerland, Austria, Sweden, Norway, Denmark, Finland, Poland, Greece, Russia, Ukraine, Turkey, Egypt, Nigeria, Kenya, South Africa, Morocco, Ethiopia, China, Japan, Korea, India,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:37:16
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+America, Antigua, Barbuda, Comoros, Fiji.
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.518	1.403	00:00.518	00:01.403	0.907	America
+2	2.789	3.252	00:02.789	00:03.252	0.853	Antigua
+3	3.272	3.694	00:03.272	00:03.694	0.779	Barbuda
+4	3.714	4.297	00:03.714	00:04.297	0.934	Comoros
+5	4.357	4.900	00:04.357	00:04.900	0.855	Fiji
+
+## Segments
+start_s	end_s	text
+0.518	4.900	America, Antigua, Barbuda, Comoros, Fiji.

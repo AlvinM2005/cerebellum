@@ -1,0 +1,31 @@
+file: US_Demo_03_S1_semantic_3_ANIMAL.wav
+participant_id: US_Demo_03
+session: S1
+block: semantic
+position_in_block: 3
+category: ANIMAL
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: cat, dog, horse, cow, pig, sheep, goat, chicken, duck, lion, tiger, bear, wolf, fox, deer, rabbit, mouse, rat, squirrel, monkey, gorilla, chimpanzee, elephant, giraffe, zebra, hippopotamus, rhinoceros, kangaroo, koala, panda, camel, llama, flamingo, penguin, eagle, owl, parrot, pelican, ostrich, snake,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:55:22
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+rat, cat, dog, cow, sheep, pig,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.782	1.123	00:00.782	00:01.123	0.973	rat
+2	1.444	1.844	00:01.444	00:01.844	0.994	cat
+3	2.165	2.546	00:02.165	00:02.546	0.949	dog
+4	2.906	3.287	00:02.906	00:03.287	0.996	cow
+5	3.668	4.028	00:03.668	00:04.028	0.874	sheep
+6	4.369	4.730	00:04.369	00:04.730	0.995	pig
+
+## Segments
+start_s	end_s	text
+0.782	4.730	rat, cat, dog, cow, sheep, pig,

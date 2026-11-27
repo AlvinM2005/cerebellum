@@ -1,0 +1,29 @@
+file: US_Demo_01_S1_phonemic_3_H.wav
+participant_id: US_Demo_01
+session: S1
+block: phonemic
+position_in_block: 3
+letter: H
+language: en
+audio_duration_s: 5.000
+model: whisperx medium (cpu, int8)
+prompt: hair, half, hall, ham, hammer, hand, happy, harbor, hard, harp, hat, hate, have, hawk, head, heal, heart, heat, heavy, helicopter, hello, helmet, help, hen, herb, hero, hide, high, hill, hippo, history, hold, hole, holiday, home, honey, hook, hope, horse, hospital,
+prompt_echo_retry: no
+transcribed_at: 2026-11-27 00:36:19
+
+# Times are seconds from the start of the recording (millisecond precision).
+# Words with start/end NA could not be time-aligned (e.g. digits).
+
+## Full text
+helicopter, habit, hyena, hello,
+
+## Words
+index	start_s	end_s	start	end	score	word
+1	0.674	1.856	00:00.674	00:01.856	0.943	helicopter
+2	2.076	2.677	00:02.076	00:02.677	0.971	habit
+3	2.837	3.598	00:02.837	00:03.598	0.922	hyena
+4	4.299	4.960	00:04.299	00:04.960	0.908	hello
+
+## Segments
+start_s	end_s	text
+0.674	4.960	helicopter, habit, hyena, hello,

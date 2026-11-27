@@ -1,0 +1,312 @@
+2026-11-26 18:24:43 | INFO | ./src/ui/pygame_render | [init_display] fullscreen: 1440 x 960
+2026-11-26 18:24:53 | WARNING | ./src/ui/pygame_render | [admin] Hand used not selected; press L/R before ENTER
+2026-11-26 18:24:55 | INFO | ./src/core/experiment_flow | Participant ID = Udemo | Dominant Hand = right | Hand Used = right | Version = 1 | Mode = demo
+2026-11-26 18:24:55 | INFO | ./src/core/saves | Results file created at C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\Udemo_VF_results_2026_11_26.csv
+2026-11-26 18:24:55 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 1
+2026-11-26 18:24:55 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 2
+2026-11-26 18:24:56 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 3
+2026-11-26 18:24:58 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 4
+2026-11-26 18:25:06 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\Udemo_VF_results_2026_11_26.csv
+2026-11-26 18:25:06 | INFO | ./src/core/trials | Saved trial 1 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\Udemo_S1_practice_1_COUNTRY.wav
+2026-11-26 18:25:29 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 5
+2026-11-26 18:25:32 | INFO | ./src/ui/pygame_render | [toggle_full_screen] Quitted fullscreen: 1600 x 900
+2026-11-26 18:25:36 | INFO | ./src/core/experiment_flow | Total task duration: 0.91 minutes (54 seconds)
+2026-11-26 18:29:19 | INFO | ./src/ui/pygame_render | [init_display] fullscreen: 1440 x 960
+2026-11-26 18:29:22 | INFO | ./src/ui/pygame_render | [toggle_full_screen] Quitted fullscreen: 1600 x 900
+2026-11-26 18:29:24 | INFO | ./src/core/experiment_flow | Total task duration: 0.13 minutes (7 seconds)
+2026-11-26 18:33:28 | INFO | ./src/ui/pygame_render | [init_display] fullscreen: 1440 x 960
+2026-11-26 18:33:35 | INFO | ./src/core/experiment_flow | Participant ID = u_demo | Dominant Hand = right | Hand Used = right | Version = 1 | Mode = demo
+2026-11-26 18:33:35 | INFO | ./src/core/saves | Results file created at C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\u_demo_VF_results_2026_11_26.csv
+2026-11-26 18:33:35 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 1
+2026-11-26 18:33:35 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 2
+2026-11-26 18:33:36 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 3
+2026-11-26 18:33:37 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 4
+2026-11-26 18:33:46 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\u_demo_VF_results_2026_11_26.csv
+2026-11-26 18:33:46 | INFO | ./src/core/trials | Saved trial 1 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\u_demo_S1_practice_1_COUNTRY.wav
+2026-11-26 18:33:48 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 5
+2026-11-26 18:33:49 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 6
+2026-11-26 18:33:58 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\u_demo_VF_results_2026_11_26.csv
+2026-11-26 18:33:58 | INFO | ./src/core/trials | Saved trial 2 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\u_demo_S1_semantic_1_FURNITURE.wav
+2026-11-26 18:34:08 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\u_demo_VF_results_2026_11_26.csv
+2026-11-26 18:34:08 | INFO | ./src/core/trials | Saved trial 3 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\u_demo_S1_semantic_2_CLOTHING.wav
+2026-11-26 18:34:12 | INFO | ./src/ui/pygame_render | [toggle_full_screen] Quitted fullscreen: 1600 x 900
+2026-11-26 18:34:15 | INFO | ./src/core/experiment_flow | Total task duration: 0.80 minutes (48 seconds)
+2026-11-26 23:21:51 | INFO | ./src/ui/pygame_render | [init_display] fullscreen: 1440 x 960
+2026-11-26 23:22:11 | INFO | ./src/core/experiment_flow | Participant ID = US_Demo_01 | Dominant Hand = right | Hand Used = right | Version = 1 | Mode = demo
+2026-11-26 23:22:11 | INFO | ./src/core/saves | Results file created at C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:22:11 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 1
+2026-11-26 23:22:15 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 2
+2026-11-26 23:22:27 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 3
+2026-11-26 23:22:29 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 4
+2026-11-26 23:22:38 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:22:38 | INFO | ./src/core/trials | Saved trial 1 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_practice_1_COUNTRY.wav
+2026-11-26 23:22:46 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 5
+2026-11-26 23:22:48 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 6
+2026-11-26 23:22:59 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:22:59 | INFO | ./src/core/trials | Saved trial 2 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_semantic_1_FURNITURE.wav
+2026-11-26 23:23:11 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:23:11 | INFO | ./src/core/trials | Saved trial 3 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_semantic_2_ANIMAL.wav
+2026-11-26 23:23:22 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:23:22 | INFO | ./src/core/trials | Saved trial 4 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_semantic_3_FRUIT.wav
+2026-11-26 23:23:32 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:23:32 | INFO | ./src/core/trials | Saved trial 5 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_semantic_4_CLOTHING.wav
+2026-11-26 23:23:33 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 7
+2026-11-26 23:23:35 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 8
+2026-11-26 23:23:44 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 9
+2026-11-26 23:23:59 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:23:59 | INFO | ./src/core/trials | Saved trial 6 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_phonemic_1_K.wav
+2026-11-26 23:24:10 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:24:10 | INFO | ./src/core/trials | Saved trial 7 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_phonemic_2_C.wav
+2026-11-26 23:24:19 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:24:19 | INFO | ./src/core/trials | Saved trial 8 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_phonemic_3_M.wav
+2026-11-26 23:24:29 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:24:29 | INFO | ./src/core/trials | Saved trial 9 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_phonemic_4_H.wav
+2026-11-26 23:24:33 | INFO | ./src/core/experiment_flow | Task completed successfully!
+2026-11-26 23:24:33 | INFO | ./src/core/experiment_flow | Total task duration: 2.74 minutes (164 seconds)
+2026-11-26 23:30:43 | INFO | ./src/ui/pygame_render | [init_display] fullscreen: 1440 x 960
+2026-11-26 23:30:53 | INFO | ./src/core/experiment_flow | Participant ID = US_Demo_01 | Dominant Hand = right | Hand Used = right | Version = 1 | Mode = demo
+2026-11-26 23:30:53 | INFO | ./src/core/saves | Results file created at C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:30:53 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 1
+2026-11-26 23:30:54 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 2
+2026-11-26 23:30:56 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 3
+2026-11-26 23:30:59 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 4
+2026-11-26 23:31:10 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:31:10 | INFO | ./src/core/trials | Saved trial 1 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_practice_1_COUNTRY.wav
+2026-11-26 23:31:13 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 5
+2026-11-26 23:31:15 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 6
+2026-11-26 23:31:24 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:31:24 | INFO | ./src/core/trials | Saved trial 2 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_semantic_1_FRUIT.wav
+2026-11-26 23:31:34 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:31:34 | INFO | ./src/core/trials | Saved trial 3 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_semantic_2_ANIMAL.wav
+2026-11-26 23:31:44 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:31:44 | INFO | ./src/core/trials | Saved trial 4 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_semantic_3_FURNITURE.wav
+2026-11-26 23:31:54 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:31:54 | INFO | ./src/core/trials | Saved trial 5 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_semantic_4_CLOTHING.wav
+2026-11-26 23:31:56 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 7
+2026-11-26 23:31:57 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 8
+2026-11-26 23:31:58 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 9
+2026-11-26 23:32:06 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:32:06 | INFO | ./src/core/trials | Saved trial 6 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_phonemic_1_C.wav
+2026-11-26 23:32:16 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:32:16 | INFO | ./src/core/trials | Saved trial 7 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_phonemic_2_K.wav
+2026-11-26 23:32:25 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:32:25 | INFO | ./src/core/trials | Saved trial 8 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_phonemic_3_H.wav
+2026-11-26 23:32:35 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_VF_results_2026_11_26.csv
+2026-11-26 23:32:35 | INFO | ./src/core/trials | Saved trial 9 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_01_S1_phonemic_4_M.wav
+2026-11-26 23:32:39 | INFO | ./src/core/experiment_flow | Task completed successfully!
+2026-11-26 23:32:39 | INFO | ./src/core/experiment_flow | Total task duration: 1.96 minutes (117 seconds)
+2026-11-26 23:53:31 | INFO | ./src/core/transcription | Loading WhisperX model 'medium' on cpu (int8)
+2026-11-26 23:57:51 | INFO | ./src/core/transcription | Loading WhisperX model 'medium' on cpu (int8)
+2026-11-27 00:03:50 | INFO | ./src/core/transcription | Loading WhisperX model 'medium' on cpu (int8)
+2026-11-27 00:04:11 | INFO | ./src/core/transcription | Transcribing 1/9: US_Demo_01_S1_practice_1_COUNTRY.wav
+2026-11-27 00:04:19 | INFO | ./src/core/transcription | Loading WhisperX alignment model for 'en'
+2026-11-27 00:04:43 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_practice_1_COUNTRY.txt
+2026-11-27 00:04:43 | INFO | ./src/core/transcription | Transcribing 2/9: US_Demo_01_S1_semantic_1_FRUIT.wav
+2026-11-27 00:04:58 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_1_FRUIT.txt
+2026-11-27 00:04:58 | INFO | ./src/core/transcription | Transcribing 3/9: US_Demo_01_S1_semantic_2_ANIMAL.wav
+2026-11-27 00:05:09 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_2_ANIMAL.txt
+2026-11-27 00:05:09 | INFO | ./src/core/transcription | Transcribing 4/9: US_Demo_01_S1_semantic_3_FURNITURE.wav
+2026-11-27 00:05:20 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_3_FURNITURE.txt
+2026-11-27 00:05:20 | INFO | ./src/core/transcription | Transcribing 5/9: US_Demo_01_S1_semantic_4_CLOTHING.wav
+2026-11-27 00:05:30 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_4_CLOTHING.txt
+2026-11-27 00:05:30 | INFO | ./src/core/transcription | Transcribing 6/9: US_Demo_01_S1_phonemic_1_C.wav
+2026-11-27 00:05:40 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_1_C.txt
+2026-11-27 00:05:40 | INFO | ./src/core/transcription | Transcribing 7/9: US_Demo_01_S1_phonemic_2_K.wav
+2026-11-27 00:05:49 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_2_K.txt
+2026-11-27 00:05:49 | INFO | ./src/core/transcription | Transcribing 8/9: US_Demo_01_S1_phonemic_3_H.wav
+2026-11-27 00:05:59 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_3_H.txt
+2026-11-27 00:05:59 | INFO | ./src/core/transcription | Transcribing 9/9: US_Demo_01_S1_phonemic_4_M.wav
+2026-11-27 00:06:08 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_4_M.txt
+2026-11-27 00:06:08 | INFO | ./src/core/transcription | Transcribed 9/9 recordings for US_Demo_01
+2026-11-27 00:06:37 | INFO | ./src/core/transcription | Loading WhisperX model 'medium' on cpu (int8)
+2026-11-27 00:07:06 | INFO | ./src/core/transcription | Transcribing 1/9: US_Demo_01_S1_practice_1_COUNTRY.wav
+2026-11-27 00:07:15 | INFO | ./src/core/transcription | Loading WhisperX alignment model for 'en'
+2026-11-27 00:07:19 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_practice_1_COUNTRY.txt
+2026-11-27 00:07:19 | INFO | ./src/core/transcription | Transcribing 2/9: US_Demo_01_S1_semantic_1_FRUIT.wav
+2026-11-27 00:07:28 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_1_FRUIT.txt
+2026-11-27 00:07:28 | INFO | ./src/core/transcription | Transcribing 3/9: US_Demo_01_S1_semantic_2_ANIMAL.wav
+2026-11-27 00:07:38 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_2_ANIMAL.txt
+2026-11-27 00:07:38 | INFO | ./src/core/transcription | Transcribing 4/9: US_Demo_01_S1_semantic_3_FURNITURE.wav
+2026-11-27 00:07:48 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_3_FURNITURE.txt
+2026-11-27 00:07:48 | INFO | ./src/core/transcription | Transcribing 5/9: US_Demo_01_S1_semantic_4_CLOTHING.wav
+2026-11-27 00:07:58 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_4_CLOTHING.txt
+2026-11-27 00:07:58 | INFO | ./src/core/transcription | Transcribing 6/9: US_Demo_01_S1_phonemic_1_C.wav
+2026-11-27 00:08:08 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_1_C.txt
+2026-11-27 00:08:08 | INFO | ./src/core/transcription | Transcribing 7/9: US_Demo_01_S1_phonemic_2_K.wav
+2026-11-27 00:08:17 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_2_K.txt
+2026-11-27 00:08:17 | INFO | ./src/core/transcription | Transcribing 8/9: US_Demo_01_S1_phonemic_3_H.wav
+2026-11-27 00:08:26 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_3_H.txt
+2026-11-27 00:08:26 | INFO | ./src/core/transcription | Transcribing 9/9: US_Demo_01_S1_phonemic_4_M.wav
+2026-11-27 00:08:35 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_4_M.txt
+2026-11-27 00:08:35 | INFO | ./src/core/transcription | Transcribed 9/9 recordings for US_Demo_01
+2026-11-27 00:14:35 | INFO | ./src/ui/pygame_render | [init_display] fullscreen: 1440 x 960
+2026-11-27 00:14:50 | INFO | ./src/core/experiment_flow | Participant ID = US_Demo_02 | Dominant Hand = right | Hand Used = right | Version = 2 | Mode = demo
+2026-11-27 00:14:50 | INFO | ./src/core/saves | Results file created at C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:14:50 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 1
+2026-11-27 00:15:04 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 2
+2026-11-27 00:15:14 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 3
+2026-11-27 00:15:36 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 4
+2026-11-27 00:15:47 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:15:47 | INFO | ./src/core/trials | Saved trial 1 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_S1_practice_1_COUNTRY.wav
+2026-11-27 00:16:02 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 5
+2026-11-27 00:16:04 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 6
+2026-11-27 00:16:13 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:16:13 | INFO | ./src/core/trials | Saved trial 2 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_S1_semantic_1_FRUIT.wav
+2026-11-27 00:16:24 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:16:24 | INFO | ./src/core/trials | Saved trial 3 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_S1_semantic_2_FURNITURE.wav
+2026-11-27 00:16:34 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:16:34 | INFO | ./src/core/trials | Saved trial 4 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_S1_semantic_3_CLOTHING.wav
+2026-11-27 00:16:44 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:16:44 | INFO | ./src/core/trials | Saved trial 5 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_S1_semantic_4_ANIMAL.wav
+2026-11-27 00:16:47 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 7
+2026-11-27 00:16:56 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 8
+2026-11-27 00:17:06 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 9
+2026-11-27 00:17:15 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:17:15 | INFO | ./src/core/trials | Saved trial 6 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_S1_phonemic_1_K.wav
+2026-11-27 00:17:27 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:17:27 | INFO | ./src/core/trials | Saved trial 7 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_S1_phonemic_2_C.wav
+2026-11-27 00:17:38 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:17:38 | INFO | ./src/core/trials | Saved trial 8 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_S1_phonemic_3_H.wav
+2026-11-27 00:17:49 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_VF_results_2026_11_27.csv
+2026-11-27 00:17:49 | INFO | ./src/core/trials | Saved trial 9 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_02_S1_phonemic_4_M.wav
+2026-11-27 00:17:55 | INFO | ./src/core/experiment_flow | Task completed successfully!
+2026-11-27 00:17:55 | INFO | ./src/core/experiment_flow | Total task duration: 3.38 minutes (202 seconds)
+2026-11-27 00:17:57 | INFO | ./src/core/experiment_flow | Transcribing recordings for US_Demo_02 (this can take a few minutes)...
+2026-11-27 00:18:02 | INFO | ./src/core/transcription | Loading WhisperX model 'medium' on cpu (int8)
+2026-11-27 00:18:35 | INFO | ./src/core/transcription | Transcribing 1/9: US_Demo_02_S1_practice_1_COUNTRY.wav
+2026-11-27 00:18:41 | INFO | ./src/core/transcription | Loading WhisperX alignment model for 'en'
+2026-11-27 00:18:45 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_practice_1_COUNTRY.txt
+2026-11-27 00:18:45 | INFO | ./src/core/transcription | Transcribing 2/9: US_Demo_02_S1_semantic_1_FRUIT.wav
+2026-11-27 00:18:54 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_semantic_1_FRUIT.txt
+2026-11-27 00:18:54 | INFO | ./src/core/transcription | Transcribing 3/9: US_Demo_02_S1_semantic_2_FURNITURE.wav
+2026-11-27 00:19:03 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_semantic_2_FURNITURE.txt
+2026-11-27 00:19:03 | INFO | ./src/core/transcription | Transcribing 4/9: US_Demo_02_S1_semantic_3_CLOTHING.wav
+2026-11-27 00:19:12 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_semantic_3_CLOTHING.txt
+2026-11-27 00:19:12 | INFO | ./src/core/transcription | Transcribing 5/9: US_Demo_02_S1_semantic_4_ANIMAL.wav
+2026-11-27 00:19:21 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_semantic_4_ANIMAL.txt
+2026-11-27 00:19:21 | INFO | ./src/core/transcription | Transcribing 6/9: US_Demo_02_S1_phonemic_1_K.wav
+2026-11-27 00:19:29 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_phonemic_1_K.txt
+2026-11-27 00:19:29 | INFO | ./src/core/transcription | Transcribing 7/9: US_Demo_02_S1_phonemic_2_C.wav
+2026-11-27 00:19:38 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_phonemic_2_C.txt
+2026-11-27 00:19:38 | INFO | ./src/core/transcription | Transcribing 8/9: US_Demo_02_S1_phonemic_3_H.wav
+2026-11-27 00:19:46 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_phonemic_3_H.txt
+2026-11-27 00:19:46 | INFO | ./src/core/transcription | Transcribing 9/9: US_Demo_02_S1_phonemic_4_M.wav
+2026-11-27 00:19:54 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_phonemic_4_M.txt
+2026-11-27 00:19:54 | INFO | ./src/core/transcription | Transcribed 9/9 recordings for US_Demo_02
+2026-11-27 00:32:44 | INFO | ./src/core/transcription | Loading WhisperX model 'medium' on cpu (int8)
+2026-11-27 00:34:36 | INFO | ./src/core/transcription | Loading WhisperX model 'medium' on cpu (int8)
+2026-11-27 00:35:02 | INFO | ./src/core/transcription | Transcribing 1/9: US_Demo_01_S1_practice_1_COUNTRY.wav
+2026-11-27 00:35:09 | INFO | ./src/core/transcription | Loading WhisperX alignment model for 'en'
+2026-11-27 00:35:12 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_practice_1_COUNTRY.txt
+2026-11-27 00:35:12 | INFO | ./src/core/transcription | Transcribing 2/9: US_Demo_01_S1_semantic_1_FRUIT.wav
+2026-11-27 00:35:22 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_1_FRUIT.txt
+2026-11-27 00:35:22 | INFO | ./src/core/transcription | Transcribing 3/9: US_Demo_01_S1_semantic_2_ANIMAL.wav
+2026-11-27 00:35:32 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_2_ANIMAL.txt
+2026-11-27 00:35:32 | INFO | ./src/core/transcription | Transcribing 4/9: US_Demo_01_S1_semantic_3_FURNITURE.wav
+2026-11-27 00:35:43 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_3_FURNITURE.txt
+2026-11-27 00:35:43 | INFO | ./src/core/transcription | Transcribing 5/9: US_Demo_01_S1_semantic_4_CLOTHING.wav
+2026-11-27 00:35:53 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_semantic_4_CLOTHING.txt
+2026-11-27 00:35:53 | INFO | ./src/core/transcription | Transcribing 6/9: US_Demo_01_S1_phonemic_1_C.wav
+2026-11-27 00:36:02 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_1_C.txt
+2026-11-27 00:36:02 | INFO | ./src/core/transcription | Transcribing 7/9: US_Demo_01_S1_phonemic_2_K.wav
+2026-11-27 00:36:10 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_2_K.txt
+2026-11-27 00:36:10 | INFO | ./src/core/transcription | Transcribing 8/9: US_Demo_01_S1_phonemic_3_H.wav
+2026-11-27 00:36:19 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_3_H.txt
+2026-11-27 00:36:19 | INFO | ./src/core/transcription | Transcribing 9/9: US_Demo_01_S1_phonemic_4_M.wav
+2026-11-27 00:36:28 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_01_S1_phonemic_4_M.txt
+2026-11-27 00:36:28 | INFO | ./src/core/transcription | Transcribed 9/9 recordings for US_Demo_01
+2026-11-27 00:36:35 | INFO | ./src/core/transcription | Loading WhisperX model 'medium' on cpu (int8)
+2026-11-27 00:37:04 | INFO | ./src/core/transcription | Transcribing 1/9: US_Demo_02_S1_practice_1_COUNTRY.wav
+2026-11-27 00:37:12 | INFO | ./src/core/transcription | Loading WhisperX alignment model for 'en'
+2026-11-27 00:37:16 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_practice_1_COUNTRY.txt
+2026-11-27 00:37:16 | INFO | ./src/core/transcription | Transcribing 2/9: US_Demo_02_S1_semantic_1_FRUIT.wav
+2026-11-27 00:37:25 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_semantic_1_FRUIT.txt
+2026-11-27 00:37:25 | INFO | ./src/core/transcription | Transcribing 3/9: US_Demo_02_S1_semantic_2_FURNITURE.wav
+2026-11-27 00:37:35 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_semantic_2_FURNITURE.txt
+2026-11-27 00:37:35 | INFO | ./src/core/transcription | Transcribing 4/9: US_Demo_02_S1_semantic_3_CLOTHING.wav
+2026-11-27 00:37:44 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_semantic_3_CLOTHING.txt
+2026-11-27 00:37:44 | INFO | ./src/core/transcription | Transcribing 5/9: US_Demo_02_S1_semantic_4_ANIMAL.wav
+2026-11-27 00:37:53 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_semantic_4_ANIMAL.txt
+2026-11-27 00:37:53 | INFO | ./src/core/transcription | Transcribing 6/9: US_Demo_02_S1_phonemic_1_K.wav
+2026-11-27 00:38:02 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_phonemic_1_K.txt
+2026-11-27 00:38:02 | INFO | ./src/core/transcription | Transcribing 7/9: US_Demo_02_S1_phonemic_2_C.wav
+2026-11-27 00:38:11 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_phonemic_2_C.txt
+2026-11-27 00:38:11 | INFO | ./src/core/transcription | Transcribing 8/9: US_Demo_02_S1_phonemic_3_H.wav
+2026-11-27 00:38:20 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_phonemic_3_H.txt
+2026-11-27 00:38:20 | INFO | ./src/core/transcription | Transcribing 9/9: US_Demo_02_S1_phonemic_4_M.wav
+2026-11-27 00:38:28 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\transcriptions\US_Demo_02_S1_phonemic_4_M.txt
+2026-11-27 00:38:28 | INFO | ./src/core/transcription | Transcribed 9/9 recordings for US_Demo_02
+2026-11-27 00:44:03 | INFO | ./src/core/transcription | All 9 recordings for US_Demo_01 are already transcribed
+2026-11-27 00:44:03 | INFO | ./src/core/transcription | All 9 recordings for US_Demo_02 are already transcribed
+2026-11-27 00:44:03 | INFO | ./src/core/saves | Results file created at C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\ZZ_PathTest\ZZ_PathTest_VF_results_2026_11_27.csv
+2026-11-27 00:50:32 | INFO | ./src/ui/pygame_render | [init_display] fullscreen: 1024 x 768
+2026-11-27 00:50:32 | INFO | ./src/core/experiment_flow | Participant ID = US_Demo_03 | Dominant Hand = right | Hand Used = right | Version = 1 | Mode = demo
+2026-11-27 00:50:32 | INFO | ./src/core/saves | Results file created at C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:50:32 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 1
+2026-11-27 00:50:32 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 2
+2026-11-27 00:50:33 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 3
+2026-11-27 00:50:33 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 4
+2026-11-27 00:50:41 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:50:41 | INFO | ./src/core/trials | Saved trial 1 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_practice_1_COUNTRY.wav
+2026-11-27 00:50:42 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 5
+2026-11-27 00:50:42 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 6
+2026-11-27 00:50:50 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:50:50 | INFO | ./src/core/trials | Saved trial 2 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_semantic_1_ANIMAL.wav
+2026-11-27 00:50:59 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:50:59 | INFO | ./src/core/trials | Saved trial 3 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_semantic_2_CLOTHING.wav
+2026-11-27 00:51:08 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:51:08 | INFO | ./src/core/trials | Saved trial 4 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_semantic_3_FURNITURE.wav
+2026-11-27 00:52:05 | INFO | ./src/ui/pygame_render | [init_display] fullscreen: 1440 x 960
+2026-11-27 00:52:26 | INFO | ./src/core/experiment_flow | Participant ID = US_Demo_03 | Dominant Hand = right | Hand Used = right | Version = 1 | Mode = demo
+2026-11-27 00:52:26 | INFO | ./src/core/saves | Results file created at C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:52:26 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 1
+2026-11-27 00:52:26 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 2
+2026-11-27 00:52:27 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 3
+2026-11-27 00:52:28 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 4
+2026-11-27 00:52:40 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:52:40 | INFO | ./src/core/trials | Saved trial 1 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_practice_1_COUNTRY.wav
+2026-11-27 00:52:42 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 5
+2026-11-27 00:52:44 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 6
+2026-11-27 00:52:56 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:52:56 | INFO | ./src/core/trials | Saved trial 2 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_semantic_1_FURNITURE.wav
+2026-11-27 00:53:05 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:53:05 | INFO | ./src/core/trials | Saved trial 3 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_semantic_2_CLOTHING.wav
+2026-11-27 00:53:14 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:53:14 | INFO | ./src/core/trials | Saved trial 4 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_semantic_3_ANIMAL.wav
+2026-11-27 00:53:23 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:53:23 | INFO | ./src/core/trials | Saved trial 5 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_semantic_4_FRUIT.wav
+2026-11-27 00:53:25 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 7
+2026-11-27 00:53:27 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 8
+2026-11-27 00:53:28 | INFO | ./src/core/experiment_flow | INSTRUCTION_PAGE | 9
+2026-11-27 00:53:37 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:53:37 | INFO | ./src/core/trials | Saved trial 6 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_phonemic_1_C.wav
+2026-11-27 00:53:47 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:53:47 | INFO | ./src/core/trials | Saved trial 7 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_phonemic_2_M.wav
+2026-11-27 00:53:56 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:53:56 | INFO | ./src/core/trials | Saved trial 8 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_phonemic_3_H.wav
+2026-11-27 00:54:06 | INFO | ./src/core/saves | Results file updated: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\US_Demo_03_VF_results_2026_11_27.csv
+2026-11-27 00:54:06 | INFO | ./src/core/trials | Saved trial 9 audio to C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\audio\US_Demo_03_S1_phonemic_4_K.wav
+2026-11-27 00:54:08 | INFO | ./src/core/experiment_flow | Task completed successfully!
+2026-11-27 00:54:08 | INFO | ./src/core/experiment_flow | Total task duration: 2.09 minutes (125 seconds)
+2026-11-27 00:54:10 | INFO | ./src/core/experiment_flow | Transcribing recordings for US_Demo_03 (this can take a few minutes)...
+2026-11-27 00:54:14 | INFO | ./src/core/transcription | Loading WhisperX model 'medium' on cpu (int8)
+2026-11-27 00:54:44 | INFO | ./src/core/transcription | Transcribing 1/9: US_Demo_03_S1_practice_1_COUNTRY.wav
+2026-11-27 00:54:51 | INFO | ./src/core/transcription | Loading WhisperX alignment model for 'en'
+2026-11-27 00:54:54 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\transcriptions\US_Demo_03_S1_practice_1_COUNTRY.txt
+2026-11-27 00:54:54 | INFO | ./src/core/transcription | Transcribing 2/9: US_Demo_03_S1_semantic_1_FURNITURE.wav
+2026-11-27 00:55:04 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\transcriptions\US_Demo_03_S1_semantic_1_FURNITURE.txt
+2026-11-27 00:55:04 | INFO | ./src/core/transcription | Transcribing 3/9: US_Demo_03_S1_semantic_2_CLOTHING.wav
+2026-11-27 00:55:12 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\transcriptions\US_Demo_03_S1_semantic_2_CLOTHING.txt
+2026-11-27 00:55:12 | INFO | ./src/core/transcription | Transcribing 4/9: US_Demo_03_S1_semantic_3_ANIMAL.wav
+2026-11-27 00:55:22 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\transcriptions\US_Demo_03_S1_semantic_3_ANIMAL.txt
+2026-11-27 00:55:22 | INFO | ./src/core/transcription | Transcribing 5/9: US_Demo_03_S1_semantic_4_FRUIT.wav
+2026-11-27 00:55:33 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\transcriptions\US_Demo_03_S1_semantic_4_FRUIT.txt
+2026-11-27 00:55:33 | INFO | ./src/core/transcription | Transcribing 6/9: US_Demo_03_S1_phonemic_1_C.wav
+2026-11-27 00:55:41 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\transcriptions\US_Demo_03_S1_phonemic_1_C.txt
+2026-11-27 00:55:41 | INFO | ./src/core/transcription | Transcribing 7/9: US_Demo_03_S1_phonemic_2_M.wav
+2026-11-27 00:55:49 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\transcriptions\US_Demo_03_S1_phonemic_2_M.txt
+2026-11-27 00:55:49 | INFO | ./src/core/transcription | Transcribing 8/9: US_Demo_03_S1_phonemic_3_H.wav
+2026-11-27 00:55:58 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\transcriptions\US_Demo_03_S1_phonemic_3_H.txt
+2026-11-27 00:55:58 | INFO | ./src/core/transcription | Transcribing 9/9: US_Demo_03_S1_phonemic_4_K.wav
+2026-11-27 00:56:06 | INFO | ./src/core/transcription | Transcript saved: C:\Users\sheep\Desktop\CognAc\cerebellum\semantic_fluency\results\US_Demo_03\transcriptions\US_Demo_03_S1_phonemic_4_K.txt
+2026-11-27 00:56:06 | INFO | ./src/core/transcription | Transcribed 9/9 recordings for US_Demo_03
