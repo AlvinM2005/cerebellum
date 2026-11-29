@@ -58,8 +58,8 @@ COLUMNS = [
     "trial",                # trial index
     "replay_index",         # clamp_demo only: 0 = first presentation, 1, 2, ... = replays after a wrong understanding check (empty otherwise)
     "block",                # block name
-    "CN",                   # clamp task: cycle number within the block (empty for clamp_demo)
-    "TN",                   # clamp task: trial number within the block
+    "cycle_number",         # clamp task: cycle number within the block (empty for clamp_demo)
+    "trial_number",         # clamp task: trial number within the block
     "phase",                # clamp task: early / late window within the block (empty otherwise)
     "cursor_feedback",      # cursor feedback type (clamp task: veridical_fb / clamped_fb / no_fb)
     "condition",            # characteristic(s) specific to the task
@@ -422,8 +422,8 @@ def update_save_clamp(
         "mapping": cfg.MAPPING,
         "trial": trial_number,
         "block": block_name,
-        "CN": cycle_number,
-        "TN": block_trial_number,
+        "cycle_number": cycle_number,
+        "trial_number": block_trial_number,
         "phase": phase,
         "cursor_feedback": cursor_feedback,
         "condition": condition,
