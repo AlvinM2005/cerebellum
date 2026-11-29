@@ -9,7 +9,7 @@ import datetime
 
 import utils.config as cfg
 from utils.logger import get_logger
-from utils.paths import participant_dir
+from utils.paths import claim_run_dir, participant_dir
 
 
 logger = get_logger("./src/core/saves")
@@ -61,7 +61,7 @@ def _today_yyyymmdd() -> str:
 
 def _results_csv_path() -> tuple[Path, str]:
     """
-    Build the results path for the current participant.
+    Build the results path for the current participant and run.
 
     :return: (csv_path, date_str)
     :rtype: tuple[Path, str]
@@ -69,39 +69,24 @@ def _results_csv_path() -> tuple[Path, str]:
     date_str = _today_yyyymmdd()
 
     base_pid = cfg.PID or "unknown"
-    stem = f"{base_pid}_{TASK_NAME}_results_{date_str}.csv"
-    csv_path = participant_dir(base_pid) / stem
+    stem = f"{base_pid}_{TASK_NAME}_results_{date_str}{cfg.RUN_SUFFIX}.csv"
+    csv_path = participant_dir(base_pid + cfg.RUN_SUFFIX) / stem
     return csv_path, date_str
 
 def create_save() -> None:
     """
-    Create a new results CSV for the current participant, writing the header row.
+    Create this run's results folder and a new results CSV with the header row.
 
-    Filename format:
-    - {PID}_{TASK_NAME}_results_YYYY_MM_DD.csv
-    - If the file exists, increment with a two-digit counter:
-      {PID}_{TASK_NAME}_results_02_YYYY_MM_DD.csv, 03, ...
+    A repeated PID gets a new folder, and the same suffix on the filename:
+    - results/{PID}/{PID}_{TASK_NAME}_results_YYYY_MM_DD.csv
+    - results/{PID}_v02/{PID}_{TASK_NAME}_results_YYYY_MM_DD_v02.csv, _v03, ...
 
     :return: None
     """
     global _current_results_path
 
-    # Ensure results/{PID}/ exists
-    participant_dir(cfg.PID or "unknown").mkdir(parents=True, exist_ok=True)
-
-    base_path, date_str = _results_csv_path()
-    if not base_path.exists():
-        csv_path = base_path
-    else:
-        base_pid = cfg.PID or "unknown"
-        counter = 2
-        while True:
-            stem = f"{base_pid}_{TASK_NAME}_results_{counter:02d}_{date_str}.csv"
-            candidate = participant_dir(base_pid) / stem
-            if not candidate.exists():
-                csv_path = candidate
-                break
-            counter += 1
+    cfg.RUN_SUFFIX = claim_run_dir(cfg.PID or "unknown")
+    csv_path, _ = _results_csv_path()
 
     with csv_path.open("w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)

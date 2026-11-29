@@ -47,11 +47,11 @@ logger = get_logger("./src/core/transcription")
 
 WHISPER_SAMPLE_RATE = 16_000
 
-# {PID}_S{session}_{block}_{position}_{ITEM}.wav — PID may itself contain underscores,
+# {PID}_S{session}_{block}_{position}_{ITEM}[_vNN].wav — PID may itself contain underscores,
 # so everything is matched from the right.
 _FILENAME_RE = re.compile(
     r"^(?P<pid>.+)_S(?P<session>\d+)_(?P<block>practice|semantic|phonemic)"
-    r"_(?P<position>\d+)_(?P<item>[^_]+)\.wav$",
+    r"_(?P<position>\d+)_(?P<item>[^_]+?)(?P<run>_v\d{2,})?\.wav$",
     re.IGNORECASE,
 )
 
@@ -61,7 +61,7 @@ _FILENAME_RE = re.compile(
 # Example words per semantic category, keyed by language then category (upper case).
 SEMANTIC_HINTS: dict[str, dict[str, list[str]]] = {
     "en": {
-        "ANIMAL": [
+        "ANIMALS": [
             "cat", "dog", "horse", "cow", "pig", "sheep", "goat", "chicken", "duck",
             "lion", "tiger", "bear", "wolf", "fox", "deer", "rabbit", "mouse", "rat",
             "squirrel", "monkey", "gorilla", "chimpanzee", "elephant", "giraffe",
@@ -72,7 +72,7 @@ SEMANTIC_HINTS: dict[str, dict[str, list[str]]] = {
             "salmon", "spider", "bee", "butterfly", "ant", "cheetah", "leopard",
             "hamster", "raccoon", "skunk", "moose", "buffalo", "otter", "seal",
         ],
-        "FRUIT": [
+        "FRUITS": [
             "apple", "banana", "orange", "grape", "strawberry", "blueberry",
             "raspberry", "blackberry", "cranberry", "cherry", "peach", "pear", "plum",
             "apricot", "mango", "pineapple", "papaya", "watermelon", "cantaloupe",
@@ -89,6 +89,16 @@ SEMANTIC_HINTS: dict[str, dict[str, list[str]]] = {
             "loveseat", "armchair", "rocking chair", "coffee table", "end table",
             "dining table", "filing cabinet", "lamp", "mirror", "headboard",
             "shelf", "chaise", "hammock", "highchair", "tv stand",
+        ],
+        "OCCUPATIONS": [
+            "teacher", "doctor", "nurse", "lawyer", "engineer", "police officer",
+            "firefighter", "chef", "cook", "waiter", "farmer", "dentist", "pharmacist",
+            "scientist", "professor", "accountant", "architect", "artist", "actor",
+            "musician", "writer", "journalist", "pilot", "driver", "mechanic",
+            "electrician", "plumber", "carpenter", "painter", "barber", "hairdresser",
+            "baker", "butcher", "cashier", "secretary", "manager", "judge", "soldier",
+            "surgeon", "veterinarian", "psychologist", "librarian", "janitor",
+            "programmer",
         ],
         "CLOTHING": [
             "shirt", "t-shirt", "blouse", "sweater", "hoodie", "jacket", "coat",
@@ -111,7 +121,7 @@ SEMANTIC_HINTS: dict[str, dict[str, list[str]]] = {
         ],
     },
     "es": {
-        "ANIMAL": [
+        "ANIMALS": [
             "gato", "perro", "caballo", "vaca", "cerdo", "oveja", "cabra", "gallina",
             "pato", "león", "tigre", "oso", "lobo", "zorro", "venado", "conejo",
             "ratón", "ardilla", "mono", "gorila", "elefante", "jirafa", "cebra",
@@ -120,7 +130,7 @@ SEMANTIC_HINTS: dict[str, dict[str, list[str]]] = {
             "lagartija", "cocodrilo", "tortuga", "rana", "tiburón", "ballena",
             "delfín", "pulpo", "araña", "abeja", "mariposa", "hormiga",
         ],
-        "FRUIT": [
+        "FRUITS": [
             "manzana", "plátano", "naranja", "uva", "fresa", "arándano", "frambuesa",
             "cereza", "durazno", "pera", "ciruela", "mango", "piña", "papaya",
             "sandía", "melón", "kiwi", "limón", "lima", "toronja", "mandarina",
@@ -133,6 +143,16 @@ SEMANTIC_HINTS: dict[str, dict[str, list[str]]] = {
             "ropero", "banco", "taburete", "banca", "litera", "cuna", "tocador",
             "vitrina", "aparador", "baúl", "mecedora", "lámpara", "espejo",
             "cabecera", "hamaca", "mesita", "perchero", "zapatero",
+        ],
+        "OCCUPATIONS": [
+            "maestro", "doctor", "médico", "enfermera", "abogado", "ingeniero",
+            "policía", "bombero", "cocinero", "mesero", "agricultor", "dentista",
+            "farmacéutico", "científico", "profesor", "contador", "arquitecto",
+            "artista", "actor", "músico", "escritor", "periodista", "piloto", "chofer",
+            "mecánico", "electricista", "plomero", "carpintero", "pintor", "peluquero",
+            "panadero", "carnicero", "cajero", "secretaria", "gerente", "juez",
+            "soldado", "cirujano", "veterinario", "psicólogo", "bibliotecario",
+            "conserje", "programador",
         ],
         "CLOTHING": [
             "camisa", "camiseta", "playera", "blusa", "suéter", "sudadera",
@@ -158,6 +178,28 @@ SEMANTIC_HINTS: dict[str, dict[str, list[str]]] = {
 # Example words per starting letter, keyed by language then letter (upper case).
 PHONEMIC_HINTS: dict[str, dict[str, list[str]]] = {
     "en": {
+        "F": [
+            "fish", "fan", "farm", "fast", "father", "face", "fall", "family", "far",
+            "fat", "feather", "feel", "fence", "field", "fight", "film", "find", "fine",
+            "finger", "fire", "first", "five", "flag", "flame", "floor", "flower",
+            "fly", "fog", "fold", "food", "foot", "forest", "fork", "form", "frame",
+            "free", "friend", "frog", "front", "fruit", "full", "fun", "funny", "fur",
+        ],
+        "A": [
+            "apple", "ant", "arm", "air", "airplane", "alarm", "album", "alive", "all",
+            "allow", "almond", "almost", "alone", "along", "also", "always", "amazing",
+            "amount", "anchor", "angel", "angry", "animal", "ankle", "answer", "apron",
+            "arch", "area", "argue", "army", "around", "arrive", "arrow", "art",
+            "artist", "ask", "asleep", "attic", "aunt", "autumn", "avocado", "awake",
+            "away", "axe",
+        ],
+        "S": [
+            "sun", "sand", "salt", "same", "sad", "safe", "sail", "salad", "sandwich",
+            "sauce", "save", "say", "school", "sea", "seat", "second", "see", "seed",
+            "sell", "send", "seven", "shadow", "shape", "sheep", "shelf", "shell",
+            "ship", "shirt", "shoe", "shop", "short", "sing", "sister", "sit", "six",
+            "sky", "sleep", "slow", "small", "smile", "snake", "snow", "soap", "sock",
+        ],
         "C": [
             "cat", "car", "cake", "candle", "camera", "candy", "cap", "card",
             "carpet", "carrot", "castle", "cave", "cereal", "chair", "chalk",
@@ -192,6 +234,29 @@ PHONEMIC_HINTS: dict[str, dict[str, list[str]]] = {
         ],
     },
     "es": {
+        "F": [
+            "faro", "falda", "familia", "fama", "farmacia", "fecha", "feliz", "feo",
+            "feria", "fiebre", "fiel", "fiesta", "figura", "fila", "filo", "fin",
+            "fino", "firma", "flaco", "flan", "flauta", "flecha", "flor", "foca",
+            "foco", "fogata", "fondo", "forma", "foto", "frasco", "fresa", "fresco",
+            "frijol", "frío", "fruta", "fuego", "fuente", "fuerte", "fumar", "fútbol",
+        ],
+        "A": [
+            "agua", "abeja", "abrazo", "abrigo", "abrir", "abuelo", "aceite", "acero",
+            "actor", "adentro", "adiós", "agosto", "águila", "aguja", "ahora", "aire",
+            "ajo", "ala", "alegre", "alfombra", "algodón", "alma", "almohada", "alto",
+            "amar", "amarillo", "amigo", "amor", "ancho", "anillo", "animal", "año",
+            "árbol", "arco", "arena", "arroz", "arte", "asado", "avión", "ayer",
+            "ayuda", "azul",
+        ],
+        "S": [
+            "sal", "sábado", "sábana", "saber", "sabor", "saco", "sala", "salida",
+            "salsa", "salud", "sandía", "sangre", "sano", "santo", "sapo", "sartén",
+            "seco", "sed", "seda", "seguro", "seis", "selva", "semana", "semilla",
+            "sentir", "señor", "serpiente", "siete", "silla", "sol", "sombra",
+            "sombrero", "sonrisa", "sopa", "suave", "subir", "sucio", "suelo", "sueño",
+            "suerte",
+        ],
         "C": [
             "casa", "cama", "carro", "cabeza", "caballo", "café", "caja", "calle",
             "camino", "campo", "canción", "cara", "carne", "carta", "cebolla",
@@ -235,6 +300,7 @@ class RecordingInfo:
     block: str        # practice / semantic / phonemic
     position: int
     item: str         # category (e.g. ANIMAL) or letter (e.g. M), upper case
+    run: str = ""     # "" for a PID's first run, else "_v02", "_v03", ...
 
     @property
     def task_type(self) -> str:
@@ -254,6 +320,7 @@ def parse_recording_name(path: Path) -> RecordingInfo | None:
         block=match["block"].lower(),
         position=int(match["position"]),
         item=match["item"].upper(),
+        run=match["run"] or "",
     )
 
 
@@ -542,12 +609,16 @@ def format_transcript(info: RecordingInfo, result: dict, transcriber: Transcribe
 # ---------- Entry points ----------
 
 def find_recordings(pid: str) -> list[RecordingInfo]:
-    """All task recordings in results/{PID}/audio/ that belong to exactly this PID."""
+    """
+    All task recordings in results/{pid}/audio/ that belong to exactly this run.
+
+    ``pid`` is the run folder name: the PID, or e.g. {PID}_v02 for a repeated run.
+    """
     recordings = []
     file_pid = filename_component(pid)  # trials.py sanitizes the PID the same way
     for path in sorted(audio_dir(pid).glob("*.wav")):
         info = parse_recording_name(path)
-        if info is not None and info.pid == file_pid:
+        if info is not None and filename_component(info.pid + info.run) == file_pid:
             recordings.append(info)
     order = {"practice": 0, "semantic": 1, "phonemic": 2}
     return sorted(recordings, key=lambda r: (r.session, order[r.block], r.position))
@@ -604,7 +675,7 @@ def transcribe_participant(
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description="Transcribe verbal-fluency recordings with WhisperX.")
-    parser.add_argument("pid", help="Participant ID, e.g. US_Demo_01")
+    parser.add_argument("pid", help="Results folder name, e.g. US_Demo_01 or US_Demo_01_v02")
     parser.add_argument("--overwrite", action="store_true", help="Redo existing transcripts")
     parser.add_argument("--model", help="Whisper model name (default from utils/config.py)")
     parser.add_argument("--device", choices=["cpu", "cuda"], help="Force CPU or GPU")

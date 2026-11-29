@@ -1,10 +1,10 @@
 item,type,practice
 country,semantic,true
-animal,semantic,false
+animals,semantic,false
+fruits,semantic,false
+occupations,semantic,false
 clothing,semantic,false
-fruit,semantic,false
-furniture,semantic,false
-k,phonemic,false
+f,phonemic,false
+a,phonemic,false
+s,phonemic,false
 m,phonemic,false
-c,phonemic,false
-h,phonemic,false

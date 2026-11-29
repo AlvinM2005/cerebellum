@@ -17,7 +17,7 @@ Install dependencies with `python -m pip install -r requirements.txt`, then run
 
 ### transcription.py
 
-- After the whole task finishes (and the window closes), every `.wav` for the current PID is
+- When the task finishes or is interrupted (and the window closes), every `.wav` saved by that run is
   transcribed with [WhisperX](https://github.com/m-bain/whisperx) into
   `results/{PID}/transcriptions/<wav name>.txt`. Recordings that already have a transcript are skipped.
 - Each transcript lists every word with start/end times in seconds to the millisecond
@@ -37,4 +37,11 @@ results/
     {PID}_VF_results_YYYY_MM_DD.csv
     audio/            one .wav per trial
     transcriptions/   one .txt per .wav
+  {PID}_v02/          same PID run again (then _v03, ...)
+    {PID}_VF_results_YYYY_MM_DD_v02.csv
+    audio/            .wav names end in _v02
+    transcriptions/
 ```
+
+Nothing is overwritten. The `participant_id` column keeps the original PID. To transcribe a
+repeated run manually, pass the folder name: `python -m core.transcription {PID}_v02`.

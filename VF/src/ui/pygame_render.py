@@ -592,5 +592,11 @@ def place_stimulus(
 
     _render_centered_text(screen, _open_sans(72), item, center_y, cfg.COCO_RGB)
 
+    go_offset = 110
+    if len(item) == 1:      # phonemic cue (a single letter): add the rule underneath
+        rule = f"Words that start with {item}"
+        _render_centered_text(screen, _open_sans(32), rule, center_y + 75, cfg.COCO_RGB)
+        go_offset = 170     # keep GO! clear of the rule line
+
     if stage == "go":
-        _render_centered_text(screen, _open_sans(64), "GO!", center_y + 110, (0, 255, 0))
+        _render_centered_text(screen, _open_sans(64), "GO!", center_y + go_offset, (0, 255, 0))

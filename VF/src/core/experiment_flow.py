@@ -285,7 +285,7 @@ def run() -> None:
         pygame.quit()
         return
 
-    task_completed = False
+    run_started = False       # True once this run has its own results folder
     participant_id = None
 
     try:
@@ -321,6 +321,7 @@ def run() -> None:
 
             # Create save
             create_save()
+            run_started = True
 
             def show_pages(screen: pygame.Surface, pages: Sequence[int]) -> pygame.Surface:
                 """Show the given instruction pages (slide numbers) in order, SPACE to advance."""
@@ -397,7 +398,6 @@ def run() -> None:
             # 9) End of Task
             screen = _show_end_page(screen, INSTRUCTIONS[10], event_handler, max_duration_ms=10000)
             logger.info("Task completed successfully!")
-            task_completed = True
 
     finally:
         cfg.GLOBAL_END_TIME = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -413,9 +413,10 @@ def run() -> None:
 
         pygame.quit()
 
-    # 10) Transcribe this participant's recordings (window is already closed).
-    if task_completed and participant_id and cfg.TRANSCRIBE_AFTER_TASK:
-        _transcribe_recordings(participant_id)
+        # 10) Transcribe this run's recordings (window is already closed). Inside `finally`
+        # so an interrupted task still gets transcripts for the trials it saved.
+        if run_started and cfg.TRANSCRIBE_AFTER_TASK:
+            _transcribe_recordings(participant_id + cfg.RUN_SUFFIX)
 
 
 def _transcribe_recordings(participant_id: str) -> None:

@@ -26,7 +26,7 @@ from ui.pygame_render import place_image, place_stimulus, toggle_full_screen
 
 logger = get_logger("./src/core/trials")
 FIXATION_SECONDS = 0.5
-CATEGORY_SECONDS = 2.0
+CATEGORY_SECONDS = 1.0
 GO_TEXT_SECONDS = 0.5
 
 
@@ -235,8 +235,8 @@ def run_trial(
     participant = filename_component(participant_id)
     session = filename_component(session_id)
     item = filename_component(stimulus.item)
-    audio_name = f"{participant}_{session}_{block}_{position_in_block}_{item}.wav"
-    audio_path = audio_dir(participant_id) / audio_name
+    audio_name = f"{participant}_{session}_{block}_{position_in_block}_{item}{cfg.RUN_SUFFIX}.wav"
+    audio_path = audio_dir(participant_id + cfg.RUN_SUFFIX) / audio_name
     audio_path.parent.mkdir(parents=True, exist_ok=True)
 
     with wave.open(str(audio_path), "wb") as audio_file:

@@ -14,6 +14,7 @@ DH: str | None = None                   # participant's dominant hand (left / ri
 UH: str | None = None                   # hand used during task (left / right)
 GROUP: int | None = None                # group index (1..6)
 SESSION: int | None = None              # session index (1..6)
+RUN_SUFFIX: str = ""                    # "" on a PID's first run, then "_v02", "_v03", ...
 GLOBAL_START_TIME: str | None = None           # task start time (ISO format)
 GLOBAL_END_TIME: str | None = None             # task end time (ISO format)
 

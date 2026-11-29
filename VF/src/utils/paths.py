@@ -42,13 +42,30 @@ def filename_component(value: str) -> str:
 
 # ---------- Per-participant results ----------
 #
-# results/{PID}/
+# results/{PID}/          first run of a PID
+# results/{PID}_v02/      second run (then _v03, ...); its files carry the same suffix
 #     {PID}_VF_results_YYYY_MM_DD.csv
 #     audio/            recorded .wav files
 #     transcriptions/   WhisperX .txt transcripts
 
 def participant_dir(pid: str) -> Path:
     return RESULTS_DIR / filename_component(pid)
+
+
+def claim_run_dir(pid: str) -> str:
+    """
+    Create a new results folder for this run, never reusing an existing one.
+
+    :return: Run suffix: "" for results/{PID}/, otherwise "_v02", "_v03", ...
+    """
+    version = 1
+    while True:
+        suffix = "" if version == 1 else f"_v{version:02d}"
+        try:
+            participant_dir(pid + suffix).mkdir(parents=True, exist_ok=False)
+            return suffix
+        except FileExistsError:
+            version += 1
 
 
 def audio_dir(pid: str) -> Path:
