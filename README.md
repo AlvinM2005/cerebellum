@@ -2,6 +2,23 @@
 
 # Cerebellar battery (track changes for final version)
 
+# Verbal fluency — (29 Nov 2026)
+
+## Transcription is now optional and auto-detected
+- At the end of a run the task checks whether WhisperX can be imported on that computer. If it can, the recordings are transcribed as before. If it cannot, transcription is skipped and the log says where the `.wav` files were left. Startup, screens, audio recording and the results CSV are identical either way, so the same code runs on both computers with nothing to edit.
+- Why: WhisperX needs torch >= 2.5.1, and PyTorch publishes no macOS Intel (x86_64) build after 2.2.2, so it cannot be installed on the Intel Mac. Recordings made there are transcribed afterwards on the Apple Silicon Mac, so every participant is transcribed with the same model and the same settings.
+- `TRANSCRIBE_AFTER_TASK` in `utils/config.py` is still the manual switch: `True` = transcribe if WhisperX is available (the default), `False` = never transcribe.
+- New `requirements-intel.txt`: numpy, pygame and sounddevice only (macOS x86_64 / Python 3.12 wheels verified). `requirements.txt` is unchanged and still installs WhisperX.
+- Nothing changed in the task itself: startup, screens, audio recording, the results CSV and the WhisperX settings (`medium`, cpu, int8, silero VAD, category / letter prompts) are untouched.
+
+## Transcribing recordings made on another computer
+- `src/core/transcribe_all.py` (new) transcribes every participant folder under a results root that has no transcripts yet, loading the Whisper model once for the whole batch instead of once per participant. From `src/`: `python -m core.transcribe_all` (default root `results/`), with `--root PATH` and `--overwrite`.
+- `TRANSCRIBE_FROM_INTEL/` (new) is a portable kit: step-by-step instructions (`READ_ME_FIRST.md`), a launcher, and a `recordings/` folder. Copy the participant folders from the Intel Mac into `recordings/`, bring the kit to the Apple Silicon Mac and run `python transcribe_here.py` inside it. The launcher only locates the task's `src/` and calls the engine there, so the transcripts are produced by the same code as the automatic ones.
+- `set_results_root()` in `utils/paths.py` (new) is what lets the transcription read and write a results folder outside the project.
+- Participant folders must keep their original names. A recording is matched to its folder by name, so a folder renamed to `_v02` whose `.wav` files lack that suffix yields no recordings; `transcribe_all` now reports this instead of skipping it silently.
+
+**Files changed:** `src/core/transcription.py`, `src/core/experiment_flow.py`, `src/utils/config.py`, `src/utils/paths.py`, `README.md`. **New:** `src/core/transcribe_all.py`, `TRANSCRIBE_FROM_INTEL/`, `requirements-intel.txt`.
+
 # Clamp — (18 Nov 2026)
 
 ## Transition between trials and search phase

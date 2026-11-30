@@ -29,3 +29,10 @@ Thumbs.db
 # keep placeholder file so folder exists
 !**/logs/.gitkeep
 !**/results/.gitkeep
+
+# =========================
+# Portable transcription kit
+# Never commit the participant recordings pasted into it
+# =========================
+**/TRANSCRIBE_FROM_INTEL/recordings/*
+!**/TRANSCRIBE_FROM_INTEL/recordings/PASTE_PARTICIPANT_FOLDERS_HERE.txt

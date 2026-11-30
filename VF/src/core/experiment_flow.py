@@ -420,15 +420,26 @@ def run() -> None:
 
 
 def _transcribe_recordings(participant_id: str) -> None:
-    """Run WhisperX on the participant's .wav files; never let a failure crash the task."""
+    """
+    Transcribe this run's .wav files, if this computer can.
+
+    WhisperX is optional. It needs torch >= 2.5.1, which has no macOS Intel build, so
+    on such a computer the recordings are simply left on disk and transcribed later on
+    a computer that has WhisperX (see TRANSCRIBE_FROM_INTEL/). The task is already
+    finished when this runs, so no transcription problem may ever interrupt it.
+    """
     try:
-        from core.transcription import transcribe_participant
-    except ImportError as error:
-        logger.warning(
-            "Skipping transcription: WhisperX is not installed (%s). "
-            "Install it with `python -m pip install whisperx`, then run "
-            "`python -m core.transcription %s` from src/.",
-            error, participant_id,
+        from core.transcription import transcribe_participant, whisperx_available
+    except ImportError:
+        logger.exception("Skipping transcription: core.transcription could not be imported.")
+        return
+
+    if not whisperx_available():
+        logger.info(
+            "WhisperX is not installed on this computer: skipping transcription. "
+            "The recordings are saved under results/%s/audio/. Copy that folder to a "
+            "computer that has WhisperX and transcribe it there (see README).",
+            participant_id,
         )
         return
 

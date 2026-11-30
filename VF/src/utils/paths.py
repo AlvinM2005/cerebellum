@@ -48,6 +48,17 @@ def filename_component(value: str) -> str:
 #     audio/            recorded .wav files
 #     transcriptions/   WhisperX .txt transcripts
 
+def set_results_root(path) -> None:
+    """
+    Point participant_dir() / audio_dir() / transcriptions_dir() at another results root.
+
+    Used when transcribing recordings copied from another computer, so the transcripts
+    are written next to those .wav files instead of under this project's results/.
+    """
+    global RESULTS_DIR
+    RESULTS_DIR = Path(path).expanduser().resolve()
+
+
 def participant_dir(pid: str) -> Path:
     return RESULTS_DIR / filename_component(pid)
 

@@ -75,7 +75,11 @@ def initialize_mode_settings():
 
 # ---------- Transcription (WhisperX) ----------
 
-TRANSCRIBE_AFTER_TASK = True        # transcribe this PID's .wav files once the task completes
+# True  = transcribe this run's .wav files when the task ends, but only if WhisperX is
+#         installed on this computer (detected automatically; a computer without it just
+#         keeps the .wav files, to be transcribed elsewhere).
+# False = never transcribe.
+TRANSCRIBE_AFTER_TASK = True
 WHISPER_DEVICE: str | None = None   # "cuda" / "cpu"; None = use the GPU if available
 WHISPER_MODEL_GPU = "large-v3"      # model used on a CUDA GPU
 WHISPER_MODEL_CPU = "medium"        # smaller model on CPU so transcription stays practical

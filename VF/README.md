@@ -1,5 +1,25 @@
 # Verbal Fluency Task
 
+### Intel Macs: no transcription, transcribe it later
+
+WhisperX needs torch >= 2.5.1, and PyTorch has no macOS Intel (x86_64) build after 2.2.2,
+so WhisperX cannot be installed on an Intel Mac. There the task notices it is missing and
+skips transcription: the `.wav` files are saved as usual, the log says where, and nothing
+else changes. Install the task on that computer with `requirements-intel.txt`.
+
+To transcribe those recordings, copy each `results/{PID}/` folder into
+`TRANSCRIBE_FROM_INTEL/recordings/`, bring that folder to a Mac that has WhisperX, and run
+`python transcribe_here.py` inside it. It uses the same engine as the automatic
+transcription, so every participant is transcribed with the same model and settings.
+Step-by-step instructions: `TRANSCRIBE_FROM_INTEL/READ_ME_FIRST.md`.
+
+Keep the participant folder names exactly as they are: each recording is matched to its
+folder by name.
+
+To transcribe several participants already in `results/`, run `python -m core.transcribe_all`
+from `src/` (`--root PATH`, `--overwrite`); it loads the model once for the whole batch.
+
+
 Install dependencies with `python -m pip install -r requirements.txt`, then run
 `python src/main.py`.
 
@@ -45,3 +65,4 @@ results/
 
 Nothing is overwritten. The `participant_id` column keeps the original PID. To transcribe a
 repeated run manually, pass the folder name: `python -m core.transcription {PID}_v02`.
+

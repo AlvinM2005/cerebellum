@@ -29,6 +29,7 @@ import argparse
 import ctypes
 import dataclasses
 import datetime
+import importlib.util
 import os
 import re
 import sys
@@ -46,6 +47,22 @@ from utils.paths import audio_dir, filename_component, transcriptions_dir
 logger = get_logger("./src/core/transcription")
 
 WHISPER_SAMPLE_RATE = 16_000
+
+
+def whisperx_available() -> bool:
+    """
+    True if WhisperX can be imported in this Python environment.
+
+    Cheap on purpose: find_spec() looks the module up without importing it, so this
+    never pays the cost of loading WhisperX / PyTorch. WhisperX needs torch >= 2.5.1
+    and PyTorch publishes no macOS Intel (x86_64) build after 2.2.2, so on such a
+    computer this returns False and the task keeps the recordings for later.
+    """
+    try:
+        return importlib.util.find_spec("whisperx") is not None
+    except (ImportError, ValueError):
+        return False
+
 
 # {PID}_S{session}_{block}_{position}_{ITEM}[_vNN].wav — PID may itself contain underscores,
 # so everything is matched from the right.
